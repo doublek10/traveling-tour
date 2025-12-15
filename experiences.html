@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kenya Experiences — SafeWhisper Travel</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f0f8ff;
+    color: #222;
+    overflow-x: hidden;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+.logo{display:flex;gap:12px;align-items:center}
+.logo .badge{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+
+header h1 {
+    color: #0088ff;
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #0088ff;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to right, #a3d9ff, #ffffff);
+    padding: 100px 60px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin: 0 0 15px;
+    color: #0057a3;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+    color: #333;
+}
+
+/* Experiences carousel */
+.experiences {
+    padding: 70px 0;
+    background: url('https://images.unsplash.com/photo-1599058917211-61db3c9d3f60?auto=format&w=1800&q=60') center/cover no-repeat;
+    position: relative;
+}
+
+.experiences::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,0.85);
+}
+
+.experiences h2 {
+    position: relative;
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 40px;
+    color: #0057a3;
+    z-index: 1;
+}
+
+/* Horizontal carousel */
+.carousel {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 0 60px;
+    scroll-behavior: smooth;
+    z-index: 1;
+    position: relative;
+}
+
+.carousel::-webkit-scrollbar {
+    height: 10px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+    background: #0088ff;
+    border-radius: 10px;
+}
+
+/* Card flip */
+.card {
+    background: #fff;
+    width: 280px;
+    height: 380px;
+    perspective: 1000px;
+    border-radius: 14px;
+    flex-shrink: 0;
+    position: relative;
+    cursor: pointer;
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    border-radius: 14px;
+}
+
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-back {
+    background: #0088ff;
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: white;
+    color: #0088ff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #e6f0ff;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header{padding: 15px 30px;}
+    .hero{padding: 60px 30px;}
+    .carousel{padding: 0 30px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo"><div class="badge">UT</div><div><div style="font-weight:700">UniqueTours</div><div style="font-size:12px;color:var(--muted)">Immersive travel experiences</div></div></div>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="booking.html">Bookings</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Kenya Experiences You Must Try</h2>
+    <p>From thrilling safaris to serene beaches and cultural adventures, explore Kenya like never before.</p>
+</section>
+
+<section class="experiences">
+    <h2>Explore Experiences</h2>
+
+    <div class="carousel">
+
+        <!-- 1 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2" alt="Maasai Mara Safari">
+                </div>
+                <div class="card-back">
+                    <h3>Maasai Mara Big 5 Safari</h3>
+                    <p>Witness lions, elephants, cheetahs, rhinos, and buffalo in the wild.</p>
+                    <a class="btn" href="booking.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="https://images.unsplash.com/photo-1518684079-6e5d3df0c9fa" alt="Amboseli Safari">
+                </div>
+                <div class="card-back">
+                    <h3>Amboseli Elephant Safari</h3>
+                    <p>Get up-close with majestic elephants with Mount Kilimanjaro as backdrop.</p>
+                    <a class="btn" href="booking.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="https://images.unsplash.com/photo-1576485436509-070a0f6a29ae" alt="Tsavo Safari">
+                </div>
+                <div class="card-back">
+                    <h3>Tsavo East & West Safari</h3>
+                    <p>Explore Kenya's vast wilderness and iconic red-soil landscapes.</p>
+                    <a class="btn" href="booking.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="https://images.unsplash.com/photo-1533631372758-36f12a28fa9e" alt="Samburu Safari">
+                </div>
+                <div class="card-back">
+                    <h3>Samburu Wildlife Adventure</h3>
+                    <p>Discover northern Kenya's rare wildlife species and stunning landscapes.</p>
+                    <a class="btn" href="booking.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090" alt="Diani Beach">
+                </div>
+                <div class="card-back">
+                    <h3>Diani Beach Paradise</h3>
+                    <p>Relax on pristine white beaches and enjoy water sports along the coast.</p>
+                    <a class="btn" href="booking.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef" alt="Aberdare Mountains">
+                </div>
+                <div class="card-back">
+                    <h3>Aberdare Mountain Trek</h3>
+                    <p>Hike through forests, waterfalls, and wildlife-rich moorlands.</p>
+                    <a class="btn" href="booking.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" alt="Mount Kenya">
+                </div>
+                <div class="card-back">
+                    <h3>Mount Kenya Climb</h3>
+                    <p>Conquer Kenya’s highest peak with breathtaking alpine views.</p>
+                    <a class="btn" href="booking.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="https://images.unsplash.com/photo-1586348940990-7d27d928b41c" alt="Nairobi National Park">
+                </div>
+                <div class="card-back">
+                    <h3>Nairobi National Park Safari</h3>
+                    <p>Spot wildlife just minutes from the capital city.</p>
+                    <a class="btn" href="booking.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
