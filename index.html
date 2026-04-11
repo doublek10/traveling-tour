@@ -1,107 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Loading — UniqueTours</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-body, html {
-    margin: 0;
-    padding: 0;
-    height: 100%;
-    font-family: 'Poppins', sans-serif;
-    background: linear-gradient(135deg,#00c6ff,#0072ff);
-    overflow: hidden;
-}
-
-.loader-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(135deg,#00c6ff,#0072ff);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    z-index: 9999;
-}
-
-.loader {
-    width: 120px;
-    height: 120px;
-    border-radius: 50%;
-    border: 12px solid #fff;
-    border-top: 12px solid #ffdd00;
-    animation: spin 1.5s linear infinite;
-    position: relative;
-}
-
-.loader::after {
-    content: "✈️";
-    position: absolute;
-    font-size: 28px;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) rotate(0deg);
-    animation: planeMove 2s linear infinite;
-}
-
-@keyframes spin {
-    0% { transform: rotate(0deg);}
-    100% { transform: rotate(360deg);}
-}
-
-@keyframes planeMove {
-    0% { transform: translate(-50%, -50%) rotate(0deg);}
-    50% { transform: translate(-50%, -50%) rotate(180deg);}
-    100% { transform: translate(-50%, -50%) rotate(360deg);}
-}
-
-.loader-text {
-    margin-top: 24px;
-    color: #fff;
-    font-weight: 600;
-    font-size: 20px;
-    text-align: center;
-    letter-spacing: 1px;
-}
-
-/* fade out animation */
-.loaded {
-    animation: fadeOut 1s forwards;
-}
-
-@keyframes fadeOut {
-    0% {opacity: 1;}
-    100% {opacity: 0; visibility: hidden;}
-}
-</style>
+    <title>Redirecting...</title>
+    <script>
+        window.location.replace("home");
+    </script>
 </head>
 <body>
-
-<div class="loader-container" id="loader">
-    <div class="loader"></div>
-    <div class="loader-text">Preparing your adventure...</div>
-</div>
-
-<script>
-// Simulate loading time and redirect
-window.addEventListener('load', () => {
-    setTimeout(()=>{
-        const loader = document.getElementById('loader');
-        loader.classList.add('loaded');
-
-        // Redirect to home.html after fade out
-        setTimeout(() => {
-            window.location.href = 'home.html';
-        }, 3000); // matches fadeOut duration
-    }, 4000); // simulate 2 seconds loading
-});
-</script>
-
 </body>
 </html>
